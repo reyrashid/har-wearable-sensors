@@ -1,0 +1,121 @@
+{
+  "accuracy": 0.8785205293518833,
+  "macro_f1": 0.8750319969279167,
+  "per_class": {
+    "WALKING": {
+      "precision": 0.8625235404896422,
+      "recall": 0.9233870967741935,
+      "f1-score": 0.8919182083739046,
+      "support": 496.0
+    },
+    "WALKING_UPSTAIRS": {
+      "precision": 0.8347107438016529,
+      "recall": 0.8577494692144374,
+      "f1-score": 0.8460732984293193,
+      "support": 471.0
+    },
+    "WALKING_DOWNSTAIRS": {
+      "precision": 0.8796791443850267,
+      "recall": 0.7833333333333333,
+      "f1-score": 0.8287153652392947,
+      "support": 420.0
+    },
+    "SITTING": {
+      "precision": 0.853763440860215,
+      "recall": 0.8085539714867617,
+      "f1-score": 0.8305439330543933,
+      "support": 491.0
+    },
+    "STANDING": {
+      "precision": 0.8345323741007195,
+      "recall": 0.8721804511278195,
+      "f1-score": 0.8529411764705882,
+      "support": 532.0
+    },
+    "LAYING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 537.0
+    },
+    "accuracy": 0.8785205293518833,
+    "macro avg": {
+      "precision": 0.8775348739395428,
+      "recall": 0.8742007203227575,
+      "f1-score": 0.8750319969279167,
+      "support": 2947.0
+    },
+    "weighted avg": {
+      "precision": 0.8790616727312862,
+      "recall": 0.8785205293518833,
+      "f1-score": 0.8780163506366576,
+      "support": 2947.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      458,
+      19,
+      19,
+      0,
+      0,
+      0
+    ],
+    [
+      41,
+      404,
+      26,
+      0,
+      0,
+      0
+    ],
+    [
+      32,
+      59,
+      329,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      397,
+      92,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      68,
+      464,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "n_features": 72,
+  "train_seconds": 0.5591979026794434,
+  "model": "rf_time_freq",
+  "data_source": "uci",
+  "config": {
+    "model": "rf_time_freq",
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 5,
+    "seed": 42,
+    "val_fraction": 0.2,
+    "data_dir": "C:\\Users\\Rey\\Desktop\\har-wearable-sensors\\data",
+    "synthetic": false,
+    "out_dir": null
+  }
+}

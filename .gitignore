@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# downloaded dataset and fake-data smoke-test output (never commit these)
+data/*
+!data/.gitkeep
+results_synthetic/
